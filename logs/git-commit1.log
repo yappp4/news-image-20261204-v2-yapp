@@ -1,0 +1,21 @@
+[main eb7477b] news-image-20261204 entry 2: THE WORLD IN ONE DAY — 24 dated stories, 6 continents, map + date check
+ 19 files changed, 844 insertions(+)
+ create mode 100644 .makefun/owner.json
+ create mode 100644 README.md
+ create mode 100644 __pycache__/draw_v2.cpython-312.pyc
+ create mode 100644 draw_v2.py
+ create mode 100644 entry.png
+ create mode 100644 logs/comp-detail.json
+ create mode 100644 logs/draw.log
+ create mode 100644 logs/draw2.log
+ create mode 100644 logs/draw3.log
+ create mode 100644 logs/git-init.log
+ create mode 100644 logs/intel2.txt
+ create mode 100644 logs/intel3.txt
+ create mode 100644 logs/kit-init.log
+ create mode 100644 logs/lb-summary.txt
+ create mode 100644 logs/overflow-check.log
+ create mode 100644 logs/req-summary.txt
+ create mode 100644 logs/run1.log
+ create mode 100644 logs/run2.log
+ create mode 100644 main.py
