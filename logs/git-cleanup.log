@@ -1,8 +1,0 @@
-rm '__pycache__/draw_v2.cpython-312.pyc'
-[main 7f81cae] cleanup: drop committed bytecode, ignore build dirs, add remaining logs
- 5 files changed, 45 insertions(+)
- create mode 100644 .gitignore
- delete mode 100644 __pycache__/draw_v2.cpython-312.pyc
- create mode 100644 logs/git-cleanup.log
- create mode 100644 logs/git-commit1.log
- create mode 100644 logs/git-status.log
